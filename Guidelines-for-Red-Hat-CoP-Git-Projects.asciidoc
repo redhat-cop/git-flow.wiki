@@ -1,0 +1,14 @@
+This wiki site outlines the workflows for contributing to our various Community of Practice projects. We follow a fairly typical link:https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow[fork-based git flow] for Open Source projects, but we'll outline some of the common actions in this wiki, as many contributors may be new to Git.
+
+== Local Setup
+
+As a new contributor, the first thing to do is to get yourself set up to contribute to a git repo.
+
+1. Create a Fork of the "Official" Repo
+A "fork" is essentially a server-side clone of a Git repository. In the pure git world this can be done with a `git clone` command on the Git server, but GitHub provides us a *fork* button to do this, just click it (in the upper right) and confirm you want to fork the repository into your own namespace.
+
+
+
+== Making a Contribution (Creating a Pull Request)
+
+== Testing a Contribution (Testing a Pull Request)
