@@ -7,8 +7,22 @@ As a new contributor, the first thing to do is to get yourself set up to contrib
 1. Create a Fork of the "Official" Repo
 +
 A "fork" is essentially a server-side clone of a Git repository. In the pure git world this can be done with a `git clone` command on the Git server, but GitHub provides us a *fork* button to do this, just click it (in the upper right) and confirm you want to fork the repository into your own namespace.
-
-
+2. Clone your fork
++
+This one is pretty self explanatory. Just make sure you clone _your_ fork and not the official fork.
++
+----
+git clone git@github.com/etsauer/git-flow.git
+----
+3. Set your local clone up to track the "Upstream" fork
++
+When I clone a repository locally, that _thing_ is appropriately referred to as your _local repository_. By default, when I run a `git clone`, git automatically sets up that _local repo_ to track the _remote repository_ I cloned from. However, since we cloned from our fork of the "official" repo, our _local repo_ is now tracking our fork. In order to keep up with changes being made to the official repo, we want to set up our _local repo_ to track the official fork, in addition to our own. This is called _adding a remote_. Here's how.
++
+----
+git remote add upstream git@github.com/redhat-cop/git-flow.git
+----
++
+So the command we ran is `git remote add`, then we gave it the name "upstream" and passed the Git URL to that _remote_. For the record, "upstream" is the common name used to refer to the official fork of a git project, but I could have named it "official" or "nutter-butter" for all git cares.
 
 == Making a Contribution (Creating a Pull Request)
 
