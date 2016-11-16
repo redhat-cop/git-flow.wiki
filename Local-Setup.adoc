@@ -1,6 +1,3 @@
-This wiki site outlines the workflows for contributing to our various Community of Practice projects. We follow a fairly typical link:https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow[fork-based git flow] for Open Source projects, but we'll outline some of the common actions in this wiki, as many contributors may be new to Git.
-
-== Local Setup
 
 As a new contributor, the first thing to do is to get yourself set up to contribute to a git repo.
 
@@ -23,7 +20,3 @@ git remote add upstream git@github.com/redhat-cop/git-flow.git
 ----
 +
 So the command we ran is `git remote add`, then we gave it the name "upstream" and passed the Git URL to that _remote_. For the record, "upstream" is the common name used to refer to the official fork of a git project, but I could have named it "official" or "nutter-butter" for all git cares.
-
-== Making a Contribution (Creating a Pull Request)
-
-== Testing a Contribution (Testing a Pull Request)
