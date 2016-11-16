@@ -5,6 +5,7 @@ This wiki site outlines the workflows for contributing to our various Community 
 As a new contributor, the first thing to do is to get yourself set up to contribute to a git repo.
 
 1. Create a Fork of the "Official" Repo
++
 A "fork" is essentially a server-side clone of a Git repository. In the pure git world this can be done with a `git clone` command on the Git server, but GitHub provides us a *fork* button to do this, just click it (in the upper right) and confirm you want to fork the repository into your own namespace.
 
 
