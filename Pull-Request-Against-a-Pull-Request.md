@@ -46,5 +46,5 @@ git commit -m"Making some changes"
 git push -u origin my-new-pr-branch
 ```
 
-Now we can navigate to our fork in GitHub, select *New Pull Request*. Select YOUR fork and new branch as the _base fork_ and the `etsauer` fork and branch as the head fork.
+Now we can navigate to our fork in GitHub, and select *New Pull Request*. Select the fork you want to merge to (`etsauer`) as the _base fork_ and select YOUR fork and branch as the head fork.
 
