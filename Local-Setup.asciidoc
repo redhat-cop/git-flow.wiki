@@ -31,7 +31,7 @@ NOTE: Usually the _default_ branch of a repo is the "master" branch, but it's po
 
 There are two methods for updating your fork. Both are explained below.
 
-=== Option 1: Rebase
+=== Option 1: Rebase (Recommended)
 
 With a _rebase_ you are essentially telling git to, first, copy the entire state of a remote branch to your local repo, then take any detected changes in my local copy and overlay them on top of the clean remote clone.
 
