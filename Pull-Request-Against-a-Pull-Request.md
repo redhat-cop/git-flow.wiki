@@ -1,4 +1,4 @@
-== QuickStart
+## QuickStart
 
 First clone you fork and set it up to track both the `redhat-cop` project and the `etsauer` forks.
 
