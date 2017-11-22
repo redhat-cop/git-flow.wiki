@@ -2,6 +2,7 @@ This wiki site outlines the workflows for contributing to our various Community 
 
 == Table of Contents
 
-1. Local Setup
-2. Contributing Code
-3. Testing a Contribution
+1. [Local Setup](https://github.com/redhat-cop/git-flow/wiki/Local-Setup)
+2. [Contributing Code (Opening a Pull Request)]()
+3. [Testing a Contribution]()
+4. [Opening a Pull Request Against A Pull Request](https://github.com/redhat-cop/git-flow/wiki/Pull-Request-Against-a-Pull-Request)
